@@ -1,0 +1,21 @@
+# Binary
+bin/
+*.exe
+
+# Environment
+.env
+
+# Go
+vendor/
+*.test
+*.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+
+# Swagger generated
+docs/docs.go
+docs/swagger.json
+docs/swagger.yaml
